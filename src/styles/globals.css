@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+body{
+    background:#F8F8F8;
+    color:#1A1A1A;
+    font-family:Inter,sans-serif;
+}
+
+h1,h2,h3,h4{
+
+font-family:"Cormorant Garamond",serif;
+
+}
+
+@theme{
+
+--font-serif:"Cormorant Garamond",serif;
+
+}
+svg path{
+
+    fill:#EFE7D8;
+
+    stroke:#D5BF9D;
+
+    stroke-width:.8;
+
+    transition:.4s;
+
+}
+
+svg path:hover{
+
+    fill:#D5B07B;
+
+    cursor:pointer;
+
+}

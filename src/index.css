@@ -1,0 +1,268 @@
+@import "tailwindcss";
+
+/* ==========================================================
+   VIDANTAECOL DESIGN SYSTEM — Paleta Vidanta
+========================================================== */
+
+:root{
+
+  /* COLORS */
+
+  --background:#F8F8F8;
+
+  --background-soft:#FFFFFF;
+
+  --surface:#FFFFFF;
+
+  --text:#1A1A1A;
+
+  --text-light:#666666;
+
+  --gold:#B89774;
+
+  --gold-hover:#A8866A;
+
+  --gold-light:#C19A6B;
+
+  --border:#E0E0E0;
+
+  --shadow:
+  0 18px 45px rgba(0,0,0,.06);
+
+  /* TYPOGRAPHY */
+
+  --font-heading:
+  "Cormorant Garamond",
+  serif;
+
+  --font-body:
+  "Inter",
+  sans-serif;
+
+}
+
+/* ==========================================================
+   RESET
+========================================================== */
+
+*,
+*::before,
+*::after{
+
+  box-sizing:border-box;
+
+}
+
+html{
+
+  scroll-behavior:smooth;
+
+}
+
+body{
+
+  margin:0;
+
+  overflow-x:hidden;
+
+  background:var(--background);
+
+  color:var(--text);
+
+  font-family:var(--font-body);
+
+  text-rendering:optimizeLegibility;
+
+  -webkit-font-smoothing:antialiased;
+
+  -moz-osx-font-smoothing:grayscale;
+
+}
+
+#root{
+
+  min-height:100vh;
+
+}
+
+/* ==========================================================
+   ELEMENTS
+========================================================== */
+
+img{
+
+  display:block;
+
+  width:100%;
+
+  max-width:100%;
+
+}
+
+button{
+
+  font:inherit;
+
+  cursor:pointer;
+
+}
+
+a{
+
+  color:inherit;
+
+  text-decoration:none;
+
+}
+
+input,
+textarea,
+select{
+
+  font:inherit;
+
+}
+
+/* ==========================================================
+   SCROLLBAR
+========================================================== */
+
+::-webkit-scrollbar{
+
+  width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+  background:#F0F0F0;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+  background:var(--gold);
+
+  border-radius:999px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+  background:var(--gold-hover);
+
+}
+
+/* ==========================================================
+   SELECTION
+========================================================== */
+
+::selection{
+
+  background:var(--gold);
+
+  color:white;
+
+}
+
+/* ==========================================================
+   UTILITIES
+========================================================== */
+
+.gold-gradient{
+
+  background:
+  linear-gradient(
+      90deg,
+      #D4C4A8,
+      #B89774,
+      #A8866A
+  );
+
+  -webkit-background-clip:text;
+
+  -webkit-text-fill-color:transparent;
+
+}
+
+.card-shadow{
+
+  box-shadow:var(--shadow);
+
+}
+
+.glass{
+
+  background:
+  rgba(255,255,255,.92);
+
+  border:
+  1px solid var(--border);
+
+  backdrop-filter:blur(22px);
+
+  -webkit-backdrop-filter:blur(22px);
+
+}
+
+.liquid-glass{
+
+    position:relative;
+
+    background:
+    rgba(255,255,255,.95);
+
+    backdrop-filter:
+    blur(28px) saturate(180%);
+
+    -webkit-backdrop-filter:
+    blur(28px) saturate(180%);
+
+    border:
+    1px solid var(--border);
+
+    box-shadow:
+    0 18px 45px rgba(0,0,0,.06);
+
+}
+
+.liquid-glass::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    border-radius:inherit;
+
+    background:
+    linear-gradient(
+
+        180deg,
+
+        rgba(255,255,255,.55),
+
+        transparent 45%
+
+    );
+
+    pointer-events:none;
+
+}
+
+/* ==========================================================
+   HEADINGS
+========================================================== */
+
+.font-heading{
+
+  font-family:var(--font-heading);
+
+}
+
+.font-body{
+
+  font-family:var(--font-body);
+
+}
