@@ -17,19 +17,25 @@ export default function DestinationLayout({
         <div
             className="
                 grid
-                gap-8
+                gap-6
+                md:grid-cols-2
                 xl:grid-cols-[1.35fr_360px_330px]
+                xl:gap-8
                 items-start
             "
         >
 
             {/* MAPA */}
 
-            <DestinationMap
+            <div className="md:col-span-2 xl:col-span-1">
 
-                destination={destination}
+                <DestinationMap
 
-            />
+                    destination={destination}
+
+                />
+
+            </div>
 
             {/* INFO */}
 

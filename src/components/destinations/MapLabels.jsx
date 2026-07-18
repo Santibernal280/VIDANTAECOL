@@ -9,14 +9,20 @@ export default function MapLabels() {
             <h2
                 className="
                     absolute
-                    top-12
+                    top-6
                     left-1/2
                     -translate-x-1/2
                     font-display
-                    text-5xl
-                    tracking-[10px]
+                    text-2xl
+                    tracking-[4px]
                     text-[#C6A06A]
                     opacity-90
+                    sm:top-8
+                    sm:text-3xl
+                    sm:tracking-[6px]
+                    md:top-12
+                    md:text-5xl
+                    md:tracking-[10px]
                 "
             >
 
@@ -29,21 +35,25 @@ export default function MapLabels() {
             <div
                 className="
                     absolute
-                    left-10
-                    bottom-28
+                    left-4
+                    bottom-16
+                    hidden
                     text-[#A7A29C]
                     opacity-60
                     leading-none
+                    sm:block
+                    md:left-10
+                    md:bottom-28
                 "
             >
 
-                <p className="font-display text-2xl tracking-[6px]">
+                <p className="font-display text-base tracking-[3px] md:text-2xl md:tracking-[6px]">
 
                     OCÉANO
 
                 </p>
 
-                <p className="mt-1 font-display text-2xl tracking-[6px]">
+                <p className="mt-1 font-display text-base tracking-[3px] md:text-2xl md:tracking-[6px]">
 
                     PACÍFICO
 
@@ -56,22 +66,26 @@ export default function MapLabels() {
             <div
                 className="
                     absolute
-                    right-[18%]
-                    top-[40%]
+                    right-[12%]
+                    top-[38%]
+                    hidden
                     text-center
                     text-[#A7A29C]
                     opacity-60
                     leading-none
+                    sm:block
+                    md:right-[18%]
+                    md:top-[40%]
                 "
             >
 
-                <p className="font-display text-xl tracking-[5px]">
+                <p className="font-display text-sm tracking-[3px] md:text-xl md:tracking-[5px]">
 
                     GOLFO
 
                 </p>
 
-                <p className="mt-2 font-display text-xl tracking-[5px]">
+                <p className="mt-2 font-display text-sm tracking-[3px] md:text-xl md:tracking-[5px]">
 
                     DE MÉXICO
 
